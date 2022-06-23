@@ -5,4 +5,15 @@ To install PassCollector, please visit the download page and download the zip fi
 * Python's pip installer
 
 **Dependencies:**
-* 
+* sqlite3
+* hashlib
+* tkinter
+* functiontools
+* trutle
+* base64
+* os
+* cryptography
+* customtkinter
+* pillow
+
+
