@@ -16,4 +16,7 @@ To install PassCollector, please visit the download page and download the zip fi
 * customtkinter
 * pillow
 
-
+**Program Setup**
+1. If Python 3.9 and/or pip installer haven't been downloaded, please install it.
+2. Install each of the ten dependencies using pip. 
+> Example: `pip install sqlite3`
