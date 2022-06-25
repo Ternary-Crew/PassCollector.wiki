@@ -19,4 +19,8 @@ To install PassCollector, please visit the download page and download the zip fi
 **Program Setup**
 1. If Python 3.9 and/or pip installer haven't been downloaded, please install it.
 2. Install each of the ten dependencies using pip. 
-> Example: `pip install sqlite3`
+     > Example: `pip install sqlite3`
+3. Download the PassCollector from the download page.
+4. Open `PassCollector.py`
+
+**How To Use PassCollector**
