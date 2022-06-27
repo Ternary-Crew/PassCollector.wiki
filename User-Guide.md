@@ -35,6 +35,6 @@ Once you created your master password, then you'll be able to enter the password
 After creating a master password, you'll have to login using the same password you created.
 ![](https://github.com/Ternary-Crew/PassCollector/blob/main/Images/Login.PNG)
 
-** Security Notes **
+**Security Notes**
 1. Deleting `password_vault.db` will loose all the data within that vault. If deleted, users must re-create a new empty vault.
 2. Inserting a total of 2 or more password would result preventing users from getting in despite inserting a correct password after 2 or more wrong password. If this happens then the users are forced to quit the application and open the program again.
