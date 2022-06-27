@@ -2,6 +2,4 @@ Welcome to the PassCollector wiki! This page documents the basic information abo
 
 PassCollector is a password manager application that is based on the user's desktop. It allows users to store their password in a protected vault that stores data of their website, username, and password. 
 
-
-![Uploading Homepage.PNG…]()
-
+![](https://github.com/Ternary-Crew/PassCollector/blob/main/Images/Homepage.PNG)
