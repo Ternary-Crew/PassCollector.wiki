@@ -1,4 +1,5 @@
-To install PassCollector, please visit the download page and download the zip file. 
+To install PassCollector, please visit the [download page](https://github.com/Ternary-Crew/PassCollector)
+ and download the zip file. 
 
 **Requirements:**
 * Python 3.9 or Later.
